@@ -1,6 +1,4 @@
-# Ansible Learning and Knowledge Transfer Resources
-
-## Getting Started
+# Starting From Scratch
 
 1. Download Tower
 * Tower Downloads: https://releases.ansible.com/ansible-tower/setup-bundle/
@@ -13,6 +11,7 @@
 * RHEL8.3 (latest): https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.3/x86_64/product-software
 
 3. SSH and login to your new RHEL system. Register RHEL, attach a valid subscription, refresh the YUM cache, and then install Ansible and Git:
+
 ```
 subscription-manager register --username={{ rhn_username }} --password={{ rhn_password }}
 subscription-manager attach
@@ -24,7 +23,8 @@ yum clean all
 yum repolist
 yum install git ansible -y
 ```
-This repo will prep a RHEL 7/8 OS, and then download, install, and configure Tower with a an org and users, project, inventory, and credential before finally kicking off a fact collection job:
+
+4. With Ansible installed, this repo will finish prepping your RHEL 7/8 OS. And then it will download, install, and configure Tower with:
 https://github.com/harrytruman/ansible-tower
 
 4. Download Tower repo and run the playbook:
@@ -33,6 +33,11 @@ git clone git@github.com:harrytruman/ansible-tower.git
 cd ansible-tower
 ansible-playbook tower-setup.yml
 ```
+
+When the role finishes running Tower will be configured with:
+* And Organization, Team, and Users
+* A Project, Inventory, and Credential
+* A job to automatically perform fact collection
 
 --------------
 
