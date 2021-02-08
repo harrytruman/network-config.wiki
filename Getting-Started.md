@@ -11,7 +11,7 @@
 ### Networking Resources
 
 Getting Started:
-1. [Intro to Ansible Networking])https://github.com/harrytruman/network-config)
+1. [Intro to Ansible Networking](https://github.com/harrytruman/network-config)
 
 2. [Facts Collection and Config Parsing](https://github.com/harrytruman/facts-machine)
 
