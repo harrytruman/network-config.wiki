@@ -1,5 +1,3 @@
-# Things to Know About Networking
-
 Are you familiar with Ansible, but new to the concept of a network? if so, this is your one-stop-shop for general "things to know" about the weird, wonderful world of networking.
 
 ## Network Devices:
