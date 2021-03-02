@@ -17,7 +17,8 @@ Are you familiar with Ansible, but new to the concept of a network? if so, this 
 * DNS
 * Syslog
 
-## Network Concepts:
+## Core Concepts:
+* [OSI Model](https://en.wikipedia.org/wiki/OSI_model#Layer_architecture) - The seven levels of purgatory
 * Routing vs. Switching
 * ARP table
 * Route table
