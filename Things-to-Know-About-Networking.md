@@ -19,6 +19,7 @@ Are you familiar with Ansible, but new to the concept of a network? if so, this 
 
 ## Core Concepts:
 * [OSI Model](https://en.wikipedia.org/wiki/OSI_model#Layer_architecture) - The seven levels of purgatory
+* Subnets
 * Routing vs. Switching
 * ARP table
 * Route table
