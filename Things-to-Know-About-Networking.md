@@ -18,6 +18,7 @@ Are you familiar with Ansible, but new to the concept of a network? if so, this 
 * Syslog
 
 ## Network Concepts:
+* Routing vs. Switching
 * ARP table
 * Route table
 * VLAN
