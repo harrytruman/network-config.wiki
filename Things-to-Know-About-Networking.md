@@ -3,10 +3,10 @@
 Are you familiar with Ansible, but new to the concept of a network? if so, this is your one-stop-shop for general "things to know" about the weird, wonderful world of networking.
 
 ## Network Devices:
-Switch (layer 2)
-Router (layer 3)
-Firewall (layer 2/3)
-Load Balancer (layer 3/4)
+* Switch (layer 2)
+* Router (layer 3)
+* Firewall (layer 2/3)
+* Load Balancer (layer 3/4)
 
 ## Protocols:
 * ARP
