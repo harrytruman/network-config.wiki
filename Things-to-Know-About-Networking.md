@@ -1,0 +1,45 @@
+# Things to Know About Networking
+
+Are you familiar with Ansible, but new to the concept of a network? if so, this is your one-stop-shop for general "things to know" about the weird, wonderful world of networking.
+
+## Network Devices:
+Switch (layer 2)
+Router (layer 3)
+Firewall (layer 2/3)
+Load Balancer (layer 3/4)
+
+## Protocols:
+* ARP
+* TCP
+* IP
+* SNMP
+* BGP
+* EIGRP
+* OSPF
+* DNS
+* Syslog
+
+## Network Concepts:
+* ARP table
+* Route table
+* VLAN
+* VPN
+* Hub and Spoke
+* Leaf and Spine
+
+Network Config "Functions":
+* AAA
+* ACL
+* Credentials
+* DNS
+* Interfaces
+* NTP
+* Routing
+* SNMP
+* Syslog
+* VPN
+
+Network Operations:
+* Backup/Restore
+* Zero-Touch Provisioning (ZTP)
+* Firmware/OS Upgrades
