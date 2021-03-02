@@ -1,12 +1,13 @@
 Are you familiar with Ansible, but new to the concept of a network? if so, this is your one-stop-shop for general "things to know" about the weird, wonderful world of networking.
 
 ## Network Devices:
-* Switch (layer 2)
-* Router (layer 3)
-* Firewall (layer 2-7)
-* Load Balancer (layer 2-7)
+* [Switch](https://www.networkworld.com/article/3584876/what-is-a-network-switch-and-how-does-it-work.html) (layer 2)
+* [Router](https://www.cloudflare.com/learning/network-layer/what-is-a-router/) (layer 3)
+* [Firewall](https://www.checkpoint.com/cyber-hub/network-security/what-is-firewall/what-is-a-hardware-firewall/) (layer 2-7)
+* [Load Balancer](https://www.nginx.com/resources/glossary/load-balancing/) (layer 2-7)
 
 ## Protocols:
+* [MAC](https://whatismyipaddress.com/mac-address) (MAC address)
 * ARP
 * TCP
 * IP
@@ -25,6 +26,7 @@ Are you familiar with Ansible, but new to the concept of a network? if so, this 
 * Route table
 * VLAN
 * VPN
+* QoS
 * Hub and Spoke
 * Leaf and Spine
 
