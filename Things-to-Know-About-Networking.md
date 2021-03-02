@@ -8,7 +8,7 @@ Are you familiar with Ansible, but new to the concept of a network? if so, this 
 
 ## Protocols:
 * [MAC](https://whatismyipaddress.com/mac-address) (MAC address)
-* ARP
+* [ARP](https://www.fortinet.com/resources/cyberglossary/what-is-arp)
 * TCP
 * IP
 * SNMP
