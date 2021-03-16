@@ -25,6 +25,7 @@ Are you familiar with Ansible, but new to the concept of a network? if so, this 
 * ARP table
 * Route table
 * VLAN
+* VRF
 * VPN
 * QoS
 * Hub and Spoke
